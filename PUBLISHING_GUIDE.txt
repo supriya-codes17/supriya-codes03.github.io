@@ -1,0 +1,19 @@
+SUPRIYA — UPDATED GRAPHIC DESIGN PORTFOLIO
+
+This folder contains:
+- index.html: your updated responsive portfolio website.
+
+The page includes six original self-initiated concept designs (not client projects), an About section, skills, services and contact links.
+
+TO UPDATE YOUR EXISTING GITHUB PAGES WEBSITE:
+1. Open your GitHub repository: supriya-codes17.github.io
+2. Open the existing index.html file.
+3. Click the pencil/Edit icon.
+4. Replace all old HTML with the complete contents of this new index.html.
+   Alternatively, use Add file > Upload files and upload this index.html, then choose the option to replace the existing file if prompted.
+5. Click Commit changes.
+6. Open Settings > Pages and confirm deployment from branch main and folder /(root).
+7. Wait a few minutes, then visit: https://supriya-codes17.github.io/
+
+IMPORTANT:
+The six portfolio visuals are original practice/concept projects made for this portfolio. They are clearly labelled as concepts and should not be described as paid client work. You can replace them with your own Canva/Photoshop work whenever you have it.
